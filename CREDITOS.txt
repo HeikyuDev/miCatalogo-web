@@ -1,0 +1,38 @@
+CRÉDITOS Y LICENCIAS DE LOS VIDEOS DE MICATALOGO
+Licencias consultadas el 27/12/2026.
+
+VOZ
+  Generada por computadora con Kokoro-82M, voz "em_alex". Licencia Apache 2.0.
+  https://huggingface.co/hexgrad/Kokoro-82M
+
+MÚSICA Y EFECTOS DE SONIDO
+  Originales, compuestos y sintetizados para estos videos (musica/componer.py y musica/mezclar.py). No usan grabaciones ni muestras de terceros.
+
+TIPOGRAFÍA E ÍCONOS
+  Bricolage Grotesque, SIL Open Font License 1.1.
+  Bootstrap Icons, licencia MIT. https://github.com/twbs/icons
+
+MAPAS
+  © colaboradores de OpenStreetMap, datos con licencia ODbL. https://www.openstreetmap.org/copyright
+  La atribución se ve dentro de los mapas.
+
+FOTOS DE LOS PRODUCTOS
+  Todas CC0 1.0 (dominio público, uso comercial permitido, sin obligación de atribuir).
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Las de WordPress se confirmaron en su página. Las de rawpixel y StockSnap, en el catálogo de Openverse, porque esos sitios no permiten la consulta automática.
+  Hamburguesa    https://wordpress.org/photos/photo/9506b12271/
+  Pizza margherita   https://wordpress.org/photos/photo/9516528906/
+  Pizza especial   https://www.rawpixel.com/image/5916950/margherita-pizza
+  Pizza bufalina   https://www.rawpixel.com/image/448258/authentic-italian-pizza-pieces (Jakub Kapusnak)
+  Empanadas    https://wordpress.org/photos/photo/6466a478e5/
+  Ensalada     https://stocksnap.io/photo/salad-bowl-PLOA1CWIRK (FOCA Stock)
+  Café       https://stocksnap.io/photo/coffee-cappuccino-UXO5P8KFS5 (Hello Goodbye)
+  Limonada     https://stocksnap.io/photo/summer-cocktail-HGO20PXZVV (Tim Sullivan)
+  Torta      https://www.rawpixel.com/image/5906755/photo-image-public-domain-food-chocolate
+
+PANTALLAS Y LOGO
+  De miCatalogo. Las pantallas son reales. El local, las personas, los teléfonos, las direcciones y los importes son inventados.
+  WhatsApp es una marca de su titular y se nombra solo para describir la función.
+
+PROGRAMA DE VIDEO
+  Remotion, licencia gratuita para personas y empresas de hasta 3 personas. https://www.remotion.dev/license
