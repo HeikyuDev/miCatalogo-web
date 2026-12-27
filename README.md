@@ -4,9 +4,14 @@
 
 ### [Ver el sitio: micatalogo.website](https://micatalogo.website)
 
-[![Recorrido completo por miCatalogo, en 7 minutos](img/poster-recorrido.webp)](https://micatalogo.website/#recorrido)
+[![Recorrido completo por miCatalogo, en 7 minutos](img/poster-recorrido.webp)](https://youtu.be/ijOcuNFNLCU)
 
-[Recorrido completo (7:08)](https://micatalogo.website/#recorrido) · [Funciones](https://micatalogo.website/#funciones) · [Preguntas frecuentes](https://micatalogo.website/#preguntas) · [Contacto](https://micatalogo.website/#contacto)
+[Funciones](https://micatalogo.website/#funciones) · [Preguntas frecuentes](https://micatalogo.website/#preguntas) · [Contacto](https://micatalogo.website/#contacto)
+
+### Videos en YouTube
+
+- [Presentación corta (1:35)](https://youtu.be/JFoKJkURR4c)
+- [Recorrido completo (7:08)](https://youtu.be/ijOcuNFNLCU)
 
 ## El problema
 
